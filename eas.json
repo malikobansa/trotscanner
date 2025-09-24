@@ -1,0 +1,18 @@
+{
+  "cli": { "version": ">= 3.0.0" },
+  "build": {
+    "preview": {
+      "android": { "buildType": "apk" },         // quick installable APK for testing
+      "developmentClient": false
+    },
+    "production": {
+      "android": { "buildType": "app-bundle" },  // AAB for Play Store
+      "developmentClient": false
+    }
+  },
+  "submit": {
+    "production": {
+      "android": { "track": "internal" }         // internal / alpha / beta / production
+    }
+  }
+}
